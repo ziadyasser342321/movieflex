@@ -10,7 +10,7 @@ const transporter=nodemailer.createTransport({
 });
 const sendemail=async(option)=>{
   const emailoption={
-    from:'netflix support<support@netflix.com>',
+    from:'netflix support<support@myproject.com>',
     to:option.email,
     subject:option.subject,
     text:option.message
